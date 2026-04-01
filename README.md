@@ -1,6 +1,6 @@
 # Ritvik Shrivastava 👋
 
-🎓 **Google Scholar:** [bit.ly/ritvikgscholar](http://bit.ly/ritvikgscholar)
+✉️ **Email:** [ritvikshrivastavaai@outlook.com](mailto:ritvikshrivastavaai@outlook.com) | 💼 **LinkedIn:** [Ritvik Shrivastava](https://www.linkedin.com/in/ritvikshrivastava) | 🎓 **Scholar:** [bit.ly/ritvikgscholar](http://bit.ly/ritvikgscholar)
 
 **Technical Lead, Multimodal AI @ Meta | NLP & Agentic Systems Expert**
 
