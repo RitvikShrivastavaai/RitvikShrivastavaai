@@ -32,7 +32,10 @@ I am a Technical Lead and Research Engineer specializing in the intersection of 
 
 ### 🎓 Education
 - **Columbia University** — Master of Science (MS), Computer Science
-- **Netaji Subhas Institute of Technology** — Bachelor of Engineering (B.E.), Information Technology (Distinction)
+  - *Focus:* Language Modeling, Machine Learning, and Applied NLP Research.
+- **Netaji Subhas Institute of Technology** — Bachelor of Engineering (B.E.), Information Technology
+  - *Grade:* Distinction | *Activities:* Debating Society
+- **Sardar Patel Vidyalaya** — Foundational Education
 
 ---
 *"Passionate about scalable AI solutions that drive innovation in multimodal and wearable AI."*
